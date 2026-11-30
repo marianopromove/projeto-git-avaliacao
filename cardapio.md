@@ -1,4 +1,4 @@
-# Cardápio da Lanchonete
+# Cardápio Especial - Promoção e Delivery
 - X-Burger Tradicional
 - Batata Frita Crocante
 - Suco Natural de Laranja
